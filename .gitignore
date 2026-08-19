@@ -1,1 +1,2 @@
 data/*.csv
+random_forest_fraud_model.pkl
